@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071d3b">
+<meta name="robots" content="noindex,nofollow">
+<title>Новогодний экспресс • Мустафа и Гани</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+<div class="shell">
+<header><span class="badge"><svg viewBox="0 0 48 48" width="38" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#ffcd56"/><path fill="#153759" d="M24 5L29 18L43 19L32 28L36 42L24 34L12 42L16 28L5 19L19 18Z"/></svg>ПОЛЯРНАЯ<br>ПОЧТА</span>
+<div class="route" aria-label="Маршрут"><span id="count">1 / 5</span><div id="stops"></div></div></header>
+<main id="page" tabindex="-1">
+<section class="scene" id="intro">
+<div class="picture"><img class="train" src="train.webp" alt="На красном поезде с подарками машет лапой белый медвежонок"><span class="lamp"></span><div class="ticket">БИЛЕТ НА ДВОИХ <b>№ 2027</b></div></div>
+<div class="copy"><div class="kicker">✦　 Мустафа и Гани 　✦</div>
+<h1>Новогодний<br><em>экспресс</em></h1>
+<p>Ту-ту-у! Мишка-машинист ищет двух помощников. Без вас поезд с подарками не тронется!</p>
+<button data-next>Поехали! <span>➜</span></button>
+<div class="sender">С любовью от дяди и тёти</div></div>
+</section>
+<section hidden class="scene" id="team">
+<div class="polaroid"><div class="photo f0"><img alt="Братья вместе за столом"></div><strong>Команда «Две звезды»</strong></div>
+<div class="copy"><div class="kicker">Проверка билетов</div><h2>Все <em>на месте?</em></h2><p>Мустафа и Гани, нажмите каждый на свой билет. Мишка поставит вам золотые печати!</p>
+<div class="pair" id="tickets"></div><p class="status" role="status"></p><button data-next disabled>К звёздам ➜</button></div>
+</section>
+<section hidden class="scene" id="stars">
+<div class="polaroid"><div class="photo f1"><img alt="Мальчики в красных футболках с жёлтыми звёздами и воздушными шарами">
+<button class="hit left" aria-label="Зажечь звезду слева"></button><button class="hit right" aria-label="Зажечь звезду справа"></button></div><strong>Две звезды для поезда</strong></div>
+<div class="copy"><div class="kicker">Станция «Солнечная»</div><h2>Включите <em>фары!</em></h2><p>Вот это да! Снимок из лета попал в зимний поезд. Найдите на футболках две звезды и нажмите на каждую.</p>
+<p class="status" role="status"></p><button data-next disabled>За подарками ➜</button></div>
+</section>
+<section hidden id="gifts">
+<div class="kicker">Вагон сюрпризов</div><h2>Кому какой <em>подарок?</em></h2><p>Нажмите на коробку со своим именем.</p>
+<div id="boxes"></div><div class="status" role="status"></div><button data-next disabled>Открыть письмо ✉</button>
+</section>
+<section hidden class="scene" id="letter">
+<div class="polaroid album"><div id="frame" class="photo f0"><img alt="Новогодний фотоальбом"></div><div class="albumbar"><button aria-label="Предыдущее фото" id="prev">‹</button><strong id="position" aria-live="polite"></strong><button aria-label="Следующее фото" id="next">›</button></div></div>
+<div class="copy"><div class="kicker">Письмо из дома</div><h2>Мустафа <em>и Гани!</em></h2><div id="words"></div><strong id="signature"></strong><button id="again">Ещё раз! ↻</button></div>
+</section>
+</main>
+<footer><button id="back" hidden>← Назад</button><span>✦　2027　✦</span><button id="skip">К письму ✉</button></footer>
+</div>
+<dialog id="surprise"><form method="dialog"><button class="close" aria-label="Закрыть">×</button><div id="prize"></div><div class="kicker" id="who"></div><h2></h2><p></p><button>Ура!</button></form></dialog>
+</body></html>
